@@ -1,2 +1,2 @@
-# zero-robotics-conversational-assistant
-RAG-grounded Conversational AI Assistant for Zero Robotics Middle School Program
+# Conversational AI Interface for Zero Robotics Program
+RAG-grounded Conversational AI Assistant for the MIT Zero Robotics Middle School Program
